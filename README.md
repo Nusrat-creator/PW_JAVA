@@ -1,13 +1,28 @@
-# PW1 Java Exercises
+# Java Practical Works
 
-A collection of Java exercises and small console programs from the PW1 practical work series. The project is organized as an IntelliJ IDEA Java module and currently provides an interactive menu for the exercises in Ex1 and Ex2.
+A collection of Java exercises for PW1, PW2, and PW3. The project is organized as an IntelliJ IDEA Java module.
 
 ## Features
+
+### PW1
 
 - Integer addition, maximum, minimum, GCD, and multiplication
 - Array sum, minimum, search, reverse, and print operations
 - Input validation and a repeatable console menu
 - Additional exercise packages for conditional statements, a basic calculator, matrix multiplication, and linear array search
+
+### PW2
+
+- Integer stack implementation with `push`, `pop`, `peek`, and `isEmpty` operations
+- 2D point representation and point-to-point Euclidean distance
+- Barycenter calculation for an array of points
+- Segment length calculated from its start and end points
+
+### PW3
+
+- String filters for lower-case, upper-case, prefix, and suffix transformations
+- Arithmetic expressions for variables, addition, multiplication, division, and subtraction
+- Dynamic expression evaluation: variable values can be updated after the expression is created
 
 ## Requirements
 
@@ -30,7 +45,19 @@ javac -encoding UTF-8 -d out $javaFiles
 java -cp out PW1.Main
 ```
 
-Choose an exercise number from the menu. Enter `0` to exit.
+Choose an exercise number from the PW1 menu. Enter `0` to exit.
+
+PW2 and PW3 do not use the PW1 menu. Run their entry points directly:
+
+```powershell
+# PW2 point example
+java -cp out 'PW2.Point$Main'
+
+# PW3 arithmetic expression example
+java -cp out PW3.Ex2.Main
+```
+
+The PW3 string filter classes and PW2 `MyStack` class can be exercised from your own Java code or tests.
 
 ## Exercise menu
 
@@ -60,6 +87,15 @@ src/
     Ex4/                   Basic calculator
     Ex5/Product/           Matrix multiplication
     Ex6/                   Linear array search
+  PW2/
+    MyStack.java           Integer stack wrapper
+    Point.java             Point, segment, and barycenter exercises
+  PW3/
+    Ex1/
+      StringFilter.java    String filter interface and implementations
+    Ex2/
+      ArithmeticExpression.java
+                             Arithmetic expression interface and implementations
 ```
 
 Compiled classes are written to `out/` during IntelliJ builds and are not part of the source workflow.
